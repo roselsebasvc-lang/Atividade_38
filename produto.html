@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Detalhes do Produto — Torra Viva</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="detail">
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">TV</span>
+        <span>Torra Viva</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="produtos.html" class="active">Produtos</a>
+      </nav>
+
+      <button type="button" id="open-cart-btn" class="cart-trigger" aria-label="Abrir carrinho">
+        <span>Carrinho</span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Caminho de navegação">
+        <a href="index.html">Início</a>
+        <span>/</span>
+        <a href="produtos.html">Produtos</a>
+        <span>/</span>
+        <strong id="breadcrumb-product">Carregando...</strong>
+      </nav>
+
+      <section id="product-detail-container" class="detail-layout"></section>
+    </div>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Combine com seu pedido</p>
+            <h2 class="section-title">Produtos relacionados</h2>
+          </div>
+          <a href="produtos.html" class="btn btn-outline">Voltar à listagem</a>
+        </div>
+
+        <div id="related-grid" class="products-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Torra Viva</strong> — Cafés Especiais &amp; Métodos de Preparo
+      </div>
+      <div class="footer-muted">Atividade 38 • Detalhes do produto</div>
+    </div>
+  </footer>
+
+  <div id="cart-backdrop" class="cart-backdrop hidden"></div>
+  <aside id="cart-drawer" class="cart-drawer hidden" aria-label="Carrinho de compras">
+    <div class="cart-header">
+      <h3>Seu Carrinho</h3>
+      <button type="button" id="close-cart-btn" class="cart-close" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span id="cart-total">R$ 0,00</span>
+      </div>
+      <button type="button" id="checkout-btn" class="btn btn-primary">Finalizar pedido</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

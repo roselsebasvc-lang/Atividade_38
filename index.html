@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Torra Viva — E-commerce de Cafés Especiais</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body data-page="home">
+  <header class="site-header">
+    <div class="container navbar">
+      <a href="index.html" class="brand">
+        <span class="brand-mark">TV</span>
+        <span>Torra Viva</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Navegação principal">
+        <a href="index.html" class="active">Início</a>
+        <a href="produtos.html">Produtos</a>
+      </nav>
+
+      <button type="button" id="open-cart-btn" class="cart-trigger" aria-label="Abrir carrinho">
+        <span>Carrinho</span>
+        <span id="cart-count" class="cart-count">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- Banner principal com informações sobre os produtos -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-banner">
+          <div class="hero-copy">
+            <span class="hero-badge">Torra Fresca Semanal • 100% Arábica</span>
+            <h1>Cafés especiais selecionados direto da fazenda para a sua xícara.</h1>
+            <p>
+              Nossos grãos são colhidos manualmente em micro-lotes de Minas Gerais e São Paulo,
+              avaliados acima de 85 pontos SCA e torrados sob demanda para preservar aroma, doçura
+              natural e notas sensoriais únicas — além de acessórios completos para o seu preparo.
+            </p>
+            <div class="hero-actions">
+              <a href="produtos.html" class="btn btn-primary">Explorar catálogo completo</a>
+              <a href="produto.html?id=cafe-serra-mantiqueira" class="btn btn-light-outline">
+                Ver lote mais vendido
+              </a>
+            </div>
+
+            <div class="hero-stats">
+              <div class="hero-stat">
+                <strong>+85 pts</strong>
+                <span>Pontuação SCA garantida</span>
+              </div>
+              <div class="hero-stat">
+                <strong>48h</strong>
+                <span>Torra após o pedido</span>
+              </div>
+              <div class="hero-stat">
+                <strong>3 estilos</strong>
+                <span>Grãos, coado ou espresso</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <svg viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="44" y="28" width="92" height="122" rx="18" fill="#c86d2d" stroke="#faf6f0" stroke-width="4" />
+              <path d="M44 52H136" stroke="#faf6f0" stroke-width="4" />
+              <rect x="60" y="68" width="60" height="58" rx="10" fill="#faf6f0" />
+              <circle cx="90" cy="97" r="15" fill="#2c1a12" />
+              <path d="M84 87C90 92 90 102 96 107" stroke="#c86d2d" stroke-width="3" stroke-linecap="round" />
+            </svg>
+            <p class="hero-visual-caption">
+              <strong>Lote Destaque:</strong> Serra da Mantiqueira — notas de chocolate amargo e caramelo.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Informações sobre a qualidade dos produtos -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Sobre nossos produtos</p>
+            <h2 class="section-title">Por que escolher os cafés e acessórios Torra Viva?</h2>
+          </div>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon">01</div>
+            <h3>Origem Rastreável</h3>
+            <p>
+              Trabalhamos com produtores familiares do Sul de Minas, Cerrado Mineiro e Alta Mogiana,
+              garantindo lotes puros e colheita seletiva.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">02</div>
+            <h3>Moagem Personalizada</h3>
+            <p>
+              Escolha receber seu café em grãos ou moído na hora para V60, prensa francesa, cafeteira
+              italiana ou máquina de espresso.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon">03</div>
+            <h3>Equipamentos de Barista</h3>
+            <p>
+              Coadores térmicos, moedores manuais e chaleiras de bico fino pensados para extrair o
+              máximo sabor de cada receita.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Vitrine de destaques -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <p class="section-eyebrow">Seleção da semana</p>
+            <h2 class="section-title">Produtos em destaque</h2>
+          </div>
+          <a href="produtos.html" class="btn btn-outline">Ver todos os produtos</a>
+        </div>
+
+        <div id="featured-grid" class="products-grid"></div>
+      </div>
+    </section>
+
+    <!-- Identidade visual: 3 cores principais -->
+    <section class="section">
+      <div class="container">
+        <div class="palette-bar">
+          <div>
+            <p class="section-eyebrow">Identidade visual</p>
+            <strong>3 cores principais do site Torra Viva</strong>
+          </div>
+          <div class="swatches">
+            <span class="swatch">
+              <span class="swatch-dot" style="background: #2c1a12"></span>
+              Marrom Expresso (#2C1A12)
+            </span>
+            <span class="swatch">
+              <span class="swatch-dot" style="background: #c86d2d"></span>
+              Caramelo Torrado (#C86D2D)
+            </span>
+            <span class="swatch">
+              <span class="swatch-dot" style="background: #faf6f0"></span>
+              Creme Areia (#FAF6F0)
+            </span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Torra Viva</strong> — Cafés Especiais &amp; Métodos de Preparo
+      </div>
+      <div class="footer-muted">Atividade 38 • E-commerce criado com HTML, CSS e JavaScript</div>
+    </div>
+  </footer>
+
+  <div id="cart-backdrop" class="cart-backdrop hidden"></div>
+  <aside id="cart-drawer" class="cart-drawer hidden" aria-label="Carrinho de compras">
+    <div class="cart-header">
+      <h3>Seu Carrinho</h3>
+      <button type="button" id="close-cart-btn" class="cart-close" aria-label="Fechar carrinho">✕</button>
+    </div>
+    <div id="cart-items" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="cart-total-row">
+        <span>Subtotal</span>
+        <span id="cart-total">R$ 0,00</span>
+      </div>
+      <button type="button" id="checkout-btn" class="btn btn-primary">Finalizar pedido</button>
+    </div>
+  </aside>
+
+  <div id="toast" class="toast hidden" role="status" aria-live="polite"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
